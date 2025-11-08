@@ -1,0 +1,6 @@
+Flask
+tensorflow
+opencv-python
+twilio
+googlemaps
+numpy
